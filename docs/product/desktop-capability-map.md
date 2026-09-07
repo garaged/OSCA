@@ -1,6 +1,6 @@
 # Desktop Capability Map
 
-Status: Active implementation authority through D10
+Status: Implemented and accepted through D10; pending merge
 
 Legend: **current** exists in the retained Python/U14 product; **foundation** is implemented as reusable desktop infrastructure; **planned** belongs to a future milestone; **gated** requires separate evidence or user enablement; **prohibited** must not be implemented.
 
@@ -25,7 +25,7 @@ Legend: **current** exists in the retained Python/U14 product; **foundation** is
 | Strategy builder and backtesting lab | current | D7 |
 | Multiple virtual portfolios and double-entry accounting | current | D8 |
 | Simulated orders and forward paper evaluation | current | D9 |
-| Point-in-time ML datasets and feature catalog | active implementation | D10 |
+| Point-in-time ML datasets and feature catalog | implemented and accepted | D10 |
 | Model registry, approval, explainability, and drift | planned | D11 |
 | Evidence-backed recommendations | gated | D12; explicit user enablement |
 | Local generative-AI assistant | gated | D13; user-managed runtime |

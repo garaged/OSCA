@@ -1,7 +1,7 @@
 # D10 Requirements Catalog — ML Data Platform, Feature Catalog, and Experiment UX
 
 - **Milestone:** D10
-- **Status:** Active implementation
+- **Status:** Implemented and accepted; pending merge
 - **Baseline:** Accepted D9 / PR #89
 - **Authority:** Product requirements sections 9, 11, 13, 15-18; ADR-0005; ADR-0009; ADR-0035; D10 intent
 

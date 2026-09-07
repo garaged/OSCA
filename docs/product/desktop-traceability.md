@@ -1,6 +1,6 @@
 # Desktop Product Traceability
 
-Status: Active implementation baseline through D10
+Status: Implemented and accepted baseline through D10; pending merge
 
 | Product intent | Governing milestones | Required evidence | Current disposition |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Status: Active implementation baseline through D10
 | Provide governed asset discovery, analysis, and visualization | D4-D6 | Data lineage, numerical golden tests, chart accessibility evidence | D4 and D5 implemented; D6 specification baseline active |
 | Provide reproducible strategy research | D7 | Versioned strategy definitions, fidelity disclosures, benchmark and sensitivity evidence | D7 accepted |
 | Provide auditable virtual portfolios and simulated orders | D8-D9 | Double-entry invariants, deterministic replay, fill-assumption evidence, recovery tests | D8-D9 accepted |
-| Provide leakage-resistant ML experimentation | D10-D11 | Point-in-time datasets, time-aware validation, baseline comparisons, approval and drift evidence | D10 active; D11 planned |
+| Provide leakage-resistant ML experimentation | D10-D11 | Point-in-time datasets, time-aware validation, baseline comparisons, approval and drift evidence | D10 implemented and accepted; D11 planned |
 | Provide explainable, fail-closed recommendations | D12 | Structured recommendation records, contradictory evidence, policy and lineage tests | Gated and unavailable in D2 |
 | Provide bounded AI assistance downstream of evidence | D13 | Grounding, tool authorization, injection resistance, budget, and provider tests | Gated and unavailable in D2 |
 | Provide reliable automation without arbitrary-command scheduling | D14 | Typed workflow schemas, recovery, alert, and secure personal-server evidence | Planned |

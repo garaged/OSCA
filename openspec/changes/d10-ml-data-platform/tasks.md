@@ -12,4 +12,4 @@
 - [x] Extend deterministic acceptance profile with sufficient D10 data and retained ML evidence.
 - [x] Complete Python/frontend/Rust, migration, recovery, boundary, and OpenSpec validation.
 - [x] Synchronize user guidance, manual acceptance, architecture status, navigation, and traceability.
-- [ ] Retain validation evidence, complete supported-platform acceptance, and finalize exit review.
+- [x] Retain validation evidence, complete supported-platform acceptance, and finalize exit review.

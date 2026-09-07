@@ -4,4 +4,4 @@ D10 turns governed retained data into reproducible, leakage-resistant local ML r
 
 See the [intent](intent.md), [specification](specification.md), [architecture](architecture.md), [traceability](traceability.md), [manual acceptance](manual-acceptance.md), [validation evidence](validation-evidence.md), and [exit review](exit-review.md).
 
-**Status: implementation complete; automated validation in progress.**
+**Status: implementation and supported-platform acceptance complete; ready for final PR review.**
