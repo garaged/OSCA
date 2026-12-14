@@ -20,7 +20,7 @@ Status: Accepted
 | D12 | Recommendation engine and recommendation center | D7, D9, D11 |
 | D13 | AI research assistant and natural-language evidence access | D6, D12 |
 | D14 | Alerts, scheduling, and optional personal server | D3, D6, D9 |
-| D15 | Reports, sharing, and governed export | D5, D6, D12 |
+| D15 | Reports, sharing, and governed export, including the [Paper Lab scorecard](../milestones/d15/paper-lab-scorecard-specification.md) | D5, D6, D9, D12 |
 | D16 | Desktop extensions and developer experience | D1, D6 |
 | D17 | Windows x86-64 support | D1-D16 relevant surfaces |
 | D18 | Accessibility, localization, reliability, performance, and UX completion | D2-D17 |
